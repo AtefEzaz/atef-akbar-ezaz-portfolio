@@ -4,17 +4,7 @@ export const education: EducationItem[] = [
   {
     school: "North South University",
     credential: "B.Sc. in Computer Science & Engineering",
-    period: "2020 \u2013 2025",
-  },
-  {
-    school: "Milestone College",
-    credential: "Higher Secondary Certificate (HSC)",
-    period: "2019",
-  },
-  {
-    school: "Bhola Govt. High School",
-    credential: "Secondary School Certificate (SSC)",
-    period: "2017",
+    period: "Graduated in 2026",
   },
 ];
 
@@ -22,7 +12,7 @@ export const experience: ExperienceItem[] = [
   {
     role: "Educational Consultant",
     org: "Phoenix Post Graduation Academy",
-    period: "2023",
+    period: "2024 - 2025",
     points: ["Maintained the organization\u2019s website."],
   },
 ];
