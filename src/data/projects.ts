@@ -198,8 +198,6 @@ export const projects: Project[] = [
     tech: ["React", "TypeScript", "Tailwind CSS", "Vite"],
     repoUrl: "https://github.com/AtefEzaz/DevStack-app",
     liveUrl: "https://dev-stack-app-chi.vercel.app/",
-    image: "/images/devstack.png",
-    featured: true,
     status: "shipped",
   },
   {
@@ -220,7 +218,7 @@ export const projects: Project[] = [
       "A conference landing page covering schedule, speakers, and registration, built from scratch with semantic HTML, custom CSS, and vanilla JavaScript.",
     tech: ["HTML", "CSS", "JavaScript"],
     repoUrl: "https://github.com/AtefEzaz/devconf2026",
-    // image: "/projects/devconf2026.png",
+
     status: "shipped",
   },
   {
