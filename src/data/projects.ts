@@ -126,6 +126,31 @@ export function getProjectImage(project: Project): string | undefined {
 
 export const projects: Project[] = [
   {
+    slug: "booknook",
+    name: "BookNook",
+    summary:
+      "A small online library where members add books, borrow them for 14 days and return them.",
+    description:
+      "A full-stack library platform with a custom 'reading room' design in light and dark themes. Members sign in with email or Google, add books with cover uploads, edit or delete their own books, and borrow or return any available copy. Live copy counts, double-borrow protection and a JWT-secured Express API keep every borrow accurate, and members can maintain their own profile with contact details.",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "DaisyUI",
+      "BetterAuth",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "Vercel",
+    ],
+    repoUrl: "https://github.com/AtefEzaz/booknook-client",
+    liveUrl: "https://booknook-client-xi-vert.vercel.app/",
+
+    image: "/images/booknook.png",
+    featured: true,
+    status: "shipped",
+  },
+  {
     slug: "bazardor",
     name: "BazarDor",
     summary:
