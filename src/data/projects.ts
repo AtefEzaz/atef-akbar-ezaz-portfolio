@@ -126,64 +126,57 @@ export function getProjectImage(project: Project): string | undefined {
 
 export const projects: Project[] = [
   {
-    slug: "booknook",
-    name: "BookNook",
+    slug: "bechedaw",
+    name: "Bechedaw",
     summary:
-      "A small online library where members add books, borrow them for 14 days and return them.",
+      "A community marketplace for buying and selling pre-owned goods, with seller approval, secure checkout and an AI shopping assistant.",
     description:
-      "A full-stack library platform with a custom 'reading room' design in light and dark themes. Members sign in with email or Google, add books with cover uploads, edit or delete their own books, and borrow or return any available copy. Live copy counts, double-borrow protection and a JWT-secured Express API keep every borrow accurate, and members can maintain their own profile with contact details.",
+      "A full-stack, role-based marketplace for buyers, sellers and admins. Users sign in with email or Google, search and filter approved listings, save favorites, pay through SSLCommerz (sandbox), download PDF receipts and review delivered orders. Sellers manage products with image uploads, while admins approve sellers and listings and moderate users. A Gemini-powered assistant recommends listings from the platform's own data, and a JWT-secured Express API enforces role access.",
     tech: [
       "Next.js",
       "TypeScript",
       "Tailwind CSS",
-      "DaisyUI",
+      "Motion",
       "BetterAuth",
       "Express.js",
       "MongoDB",
       "JWT",
+      "SSLCommerz",
+      "Gemini API",
+      "ImgBB",
       "Vercel",
     ],
-    repoUrl: "https://github.com/AtefEzaz/booknook-client",
-    liveUrl: "https://booknook-client-xi-vert.vercel.app/",
+    repoUrl: "https://github.com/AtefEzaz/bechedaw-client",
+    liveUrl: "https://bechedaw-client-sigma.vercel.app/",
 
-    image: "/images/booknook.png",
+    image: "/images/bechedaw.png",
     featured: true,
     status: "shipped",
   },
   {
-    slug: "bazardor",
-    name: "BazarDor",
+    slug: "wedplan",
+    name: "WedPlan",
     summary:
-      "A Bangla price tracker for everyday groceries, with daily market prices at a glance.",
+      "A role-based wedding planning platform where couples discover vendors and send booking requests, and vendors upgrade to Premium through Stripe.",
     description:
-      "A responsive Bangla-first web app that tracks the daily prices of rice, lentils, oil, vegetables, fish, meat, eggs and spices. Users can see which prices rose or fell today, sort products by price, and sign in with email, Google or GitHub to compare minimum, maximum and average prices across different bazars.",
+      "A full-stack wedding planning platform for customers, vendors and admins. Users sign in with email or Google, browse approved services with search, category and location filters and price sorting, and send booking requests that vendors accept or reject exactly once. Vendors publish services with image uploads, manage requests, and upgrade from the Free plan (3 active services) to Premium through Stripe Checkout, which unlocks unlimited listings. Admins approve services, block users and review read-only transactions. A JWT-secured Express API verifies roles and ownership on every protected route.",
     tech: [
       "Next.js",
       "TypeScript",
       "Tailwind CSS",
+      "Motion",
       "BetterAuth",
+      "Express.js",
       "MongoDB",
+      "JWT",
+      "Stripe",
+      "ImgBB",
       "Vercel",
     ],
-    repoUrl: "https://github.com/AtefEzaz/BazarDor-app",
-    liveUrl: "https://daily-bazar-dor-beige.vercel.app/",
+    repoUrl: "https://github.com/AtefEzaz/wedplan-client",
+    liveUrl: "https://wedplan-client-seven-eosin.vercel.app/",
 
-    image: "/images/daily-bazar-dor.png",
-    featured: true,
-    status: "shipped",
-  },
-  {
-    slug: "fitlog",
-    name: "FitLog",
-    summary:
-      "A workout library to browse exercises and log your training honestly.",
-    description:
-      "A responsive workout library where users browse exercises and log their training sessions. Built with a clean, dark interface and a focus on simple, honest tracking.",
-    tech: ["React", "TypeScript", "Tailwind CSS", "Next.js", "Vercel"],
-    repoUrl: "https://github.com/AtefEzaz/fitlog",
-    liveUrl: "https://fitlog-opal-seven.vercel.app/",
-
-    image: "/images/fitlog.png",
+    image: "/images/wedplan.png",
     featured: true,
     status: "shipped",
   },
